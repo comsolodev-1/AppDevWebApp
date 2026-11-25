@@ -30,4 +30,4 @@ for root, _, files in os.walk(INPUT):
         else:
             shutil.copy2(src, dst)
 sdadsa
-print("Done. Check:", OUTPUT)
+print("Done. Check:", OUTPUT) #asdasd
