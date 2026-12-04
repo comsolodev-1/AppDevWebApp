@@ -29,5 +29,5 @@ for root, _, files in os.walk(INPUT):
             print("cleaned", f)
         else:
             shutil.copy2(src, dst)
-sdadsa
-print("Done. Check:", OUTPUT) #asdasddsadsadsagsdgsdfsd
+
+print("Done. Check:", OUTPUT) 
